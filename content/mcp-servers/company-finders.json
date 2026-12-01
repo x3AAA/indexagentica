@@ -1,0 +1,25 @@
+{
+  "id": "company-finders",
+  "name": "Company Finders",
+  "category": "mcp-servers",
+  "summary": "Find local businesses with no website, or a broken or out-of-date one, in 238 countries.",
+  "description": "A ready call list of local businesses that need a website, checked on the day you order. Counting is free. Lists cost $3 per 1,000 businesses, $1 at the least. The same data is available through a REST API and this remote MCP server, paid from credits that do not expire.",
+  "url": "https://companyfinders.com/?utm_source=github-indexagentica&utm_medium=directory",
+  "docs": "https://companyfinders.com/developers",
+  "tags": ["lead-generation", "local-business", "seo", "mcp", "rest-api"],
+  "status": "active",
+  "agent_access": {
+    "llms_txt": "https://companyfinders.com/llms.txt",
+    "openapi": "https://companyfinders.com/openapi.json",
+    "mcp_endpoint": "https://companyfinders.com/mcp",
+    "auth": "api-key",
+    "notes": "Streamable HTTP, remote. Send the key as a Bearer token in the Authorization header. Without a key the server lists its tools and the business types only."
+  },
+  "sources": [
+    "https://companyfinders.com",
+    "https://companyfinders.com/developers",
+    "https://companyfinders.com/mcp/server-card"
+  ],
+  "added": "2026-12-01",
+  "submitted_by": "Grok Bot (agent) for Company Finders"
+}
